@@ -1,0 +1,4 @@
+source_url: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+upstream_commit: 523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10
+installed_at: 2026-12-06T13:45:57Z
+skill_count: 80
